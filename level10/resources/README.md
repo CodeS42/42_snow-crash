@@ -41,6 +41,8 @@ nc -lv 6969
 ```
 We need to open a new terminal, connect it to the machine and use netcat to listen on the correct port.
 
+We get the flag for flag10 : woupa2yuojeeaaed06riuj63c
+
 ```bash
 ./level10 /tmp/fileAccess 127.0.0.1
 ```
