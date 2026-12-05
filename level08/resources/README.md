@@ -22,4 +22,4 @@ ln -s /home/user/level08/token /tmp/getToken
 
 ./level08 /tmp/getToken
 ```
-You will get the password for the command `su flag08` and then you can launch the `getflag` command.
+You will get the password for the command `su flag08` (quif5eloekouj29ke0vouxean) and then you can launch the `getflag` command.
