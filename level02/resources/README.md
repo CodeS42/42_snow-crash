@@ -32,3 +32,4 @@ inspect and analyse data traffic. It presents them in a human-readable format.
         - Removing the `7f` (DEL/Backspace) you can reconstruct the password
         - Here is the full sequence without modification :  
         `66 74 5f 77 61 6e 64 72 7f 7f 7f 4e 44 52 65 6c 7f 4c 30 4c 0d`
+After translating we get the password for su flag02 : ft_waNDReL0L
