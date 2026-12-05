@@ -15,7 +15,7 @@ local server = assert(socket.bind("127.0.0.1", 5151))
 prog = io.popen("echo "..pass.." | sha1sum", "r")
 ```
 You can see that the code has a function waiting for a password.
-The coode is running on localhost, listening on port 5151.  
+The code is running on localhost, listening on port 5151.  
 `io.popen` is a Lua system command function used to start a program in a separate process and return a file handle that you can use to read data from it.  
 The output is not directly in the program, it 'waits' in the Lua pipe.
 
